@@ -18,7 +18,7 @@ public class VariableApp{
                 System.out.println("There is " + daysInWeek + " days in the week");
                 System.out.println("The price of a sandwich is" + price);
 
-                int applesBought = 7;
+                int applesBought = 6;
                 double applePrice = 3.47;
                 double appleFinalPrice = applePrice * applesBought;
 
